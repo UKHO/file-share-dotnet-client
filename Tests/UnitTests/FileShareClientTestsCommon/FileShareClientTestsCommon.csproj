@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
-    <PackageReference Include="System.Text.Encodings.Web" Version="9.0.22" />
+    <PackageReference Include="System.Text.Encodings.Web" Version="10.0.16" />
     <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
