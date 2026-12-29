@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>net10.0;net9.0;net8.0;net48</TargetFrameworks>
     <ImplicitUsings>disable</ImplicitUsings>
@@ -12,7 +12,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="FakeItEasy" Version="8.3.0" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="9.0.19" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="9.0.22" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.16" />
     <PackageReference Include="Microsoft.Identity.Client" Version="4.83.3" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
